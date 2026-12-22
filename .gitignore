@@ -1,0 +1,15 @@
+local/
+.codex/
+.jez/
+backups/
+.DS_Store
+*.log
+node_modules/
+dist/
+build/
+coverage/
+output/
+.playwright-cli/
+.env
+.env.*
+!.env.example

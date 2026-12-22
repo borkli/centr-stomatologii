@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Центр Стоматологии — Казань, пр. Камалеева, 34</title>
+  <meta name="description" content="Бесплатный первичный осмотр, профчистка «Всё включено» 5 500 ₽, корейские импланты от 22 800 ₽, рассрочка 0%, микроскоп и лечение под наркозом. Казань, пр. Камалеева, 34.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Центр Стоматологии — на главную">
+        <img src="./assets/logo-round.png" alt="Логотип Центр Стоматологии" width="40" height="40">
+        <span class="brand-name">Центр Стоматологии</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#offers">Акции</a>
+        <a href="#services">Направления</a>
+        <a href="#installment">Рассрочка</a>
+        <a href="#about">О центре</a>
+        <a href="#doctors">Врачи</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+78432072752">+7 843 207 27 52</a>
+        <div class="header-channels">
+          <a class="social-icon-btn" href="https://max.ru/u/f9LHodD0cOJxEsJPGJnvyHu5Z9IA0JkzHbpvGZS8a227WwFG_WCtech0sI8" target="_blank" rel="noreferrer noopener" aria-label="Написать в MAX" title="MAX">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+              <path d="M12 3C6.9 3 3 6.8 3 11.7c0 2.1.8 4.1 2.1 5.6L4.3 21l4.1-1.3c1.1.4 2.3.7 3.6.7 5.1 0 9-3.8 9-8.7S17.1 3 12 3Z" fill="currentColor" opacity="0.14"/>
+              <path d="M12 3C6.9 3 3 6.8 3 11.7c0 2.1.8 4.1 2.1 5.6L4.3 21l4.1-1.3c1.1.4 2.3.7 3.6.7 5.1 0 9-3.8 9-8.7S17.1 3 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M8.4 14.5V9.3l3.6 3.1 3.6-3.1v5.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="social-icon-btn" href="https://vk.ru/stomat_center_116" target="_blank" rel="noreferrer noopener" aria-label="Страница ВКонтакте" title="ВКонтакте">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12.78 16.5c-5.47 0-8.59-3.75-8.72-10h2.74c.09 4.59 2.11 6.53 3.71 6.93V6.5h2.58v3.96c1.58-.17 3.24-1.97 3.8-3.96h2.58c-.43 2.45-2.23 4.25-3.51 5 1.28.6 3.33 2.17 4.11 5h-2.84c-.61-1.9-2.13-3.37-4.14-3.57v3.57h-.31Z"/>
+            </svg>
+          </a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="#booking">Записаться</a>
+      </div>
+
+      <div class="mobile-header-controls">
+        <a class="mobile-call-btn" href="tel:+78432072752" aria-label="Позвонить в клинику +7 843 207 27 52">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.7 2.7a2 2 0 0 1-.4 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.4 1.8.6 2.7.7a2 2 0 0 1 1.8 2.1Z"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+      <div class="mobile-drawer__inner">
+        <nav class="mobile-nav" aria-label="Мобильное меню">
+          <a href="#offers" data-drawer-link>Акции</a>
+          <a href="#services" data-drawer-link>Направления</a>
+          <a href="#installment" data-drawer-link>Рассрочка 0%</a>
+          <a href="#about" data-drawer-link>О центре</a>
+          <a href="#doctors" data-drawer-link>Врачи</a>
+          <a href="#contacts" data-drawer-link>Контакты</a>
+        </nav>
+        <div class="mobile-drawer__actions">
+          <a class="btn btn-primary" href="#booking" data-drawer-link>Записаться на осмотр</a>
+          <div class="mobile-drawer__links">
+            <a class="btn btn-outline" href="https://max.ru/u/f9LHodD0cOJxEsJPGJnvyHu5Z9IA0JkzHbpvGZS8a227WwFG_WCtech0sI8" target="_blank" rel="noreferrer noopener">Написать в MAX</a>
+            <a class="btn btn-outline" href="https://vk.ru/stomat_center_116" target="_blank" rel="noreferrer noopener">ВКонтакте</a>
+          </div>
+          <a class="mobile-phone" href="tel:+78432072752">+7 843 207 27 52</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO (Открытый светлый сплит без «серой коробки») -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-status" data-clinic-status>
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Казань, пр. Камалеева, 34 &middot; Пн–Пт 08:00–20:00, Сб–Вс 09:00–15:00</span>
+          </p>
+          <h1>Бесплатный первичный осмотр</h1>
+          <p class="hero-lead">Врач ответит на вопросы и составит план лечения со стоимостью процедур.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking" data-select-topic="Бесплатный первичный осмотр">Записаться на осмотр</a>
+            <a class="hero-alt-link" href="https://max.ru/u/f9LHodD0cOJxEsJPGJnvyHu5Z9IA0JkzHbpvGZS8a227WwFG_WCtech0sI8" target="_blank" rel="noreferrer noopener">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                <path d="M12 3C6.9 3 3 6.8 3 11.7c0 2.1.8 4.1 2.1 5.6L4.3 21l4.1-1.3c1.1.4 2.3.7 3.6.7 5.1 0 9-3.8 9-8.7S17.1 3 12 3Z" fill="currentColor" opacity="0.14"/>
+                <path d="M12 3C6.9 3 3 6.8 3 11.7c0 2.1.8 4.1 2.1 5.6L4.3 21l4.1-1.3c1.1.4 2.3.7 3.6.7 5.1 0 9-3.8 9-8.7S17.1 3 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M8.4 14.5V9.3l3.6 3.1 3.6-3.1v5.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              или написать в MAX
+            </a>
+          </div>
+
+          <div class="hero-trust-row">
+            <span>Перезвоним в течение 15 минут</span>
+            <span class="dot-sep" aria-hidden="true">&middot;</span>
+            <a href="https://yandex.ru/maps/org/tsentr_stomatologii/43495302556/" target="_blank" rel="noreferrer noopener">Отзывы на Яндекс.Картах ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="./assets/hero-treatment.webp" alt="Врач и ассистент Центра Стоматологии на приёме" width="800" height="800">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. АКЦИИ И ПОПУЛЯРНЫЕ УСЛУГИ (Асимметричный флагман 60/40, без 3 одинаковых карточек) -->
+    <section class="section" id="offers" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <h2>Акции и популярные услуги</h2>
+        </div>
+
+        <div class="offers-layout">
+          <article class="offer-flagship">
+            <div class="offer-flagship__head">
+              <span class="flagship-label">Всё включено</span>
+              <span class="flagship-price">5 500 ₽</span>
+            </div>
+            <h3>Профчистка зубов «Всё включено»</h3>
+            <p class="offer-desc">Четыре этапа гигиены за один визит без скрытых доплат за расходники.</p>
+
+            <ol class="steps-strip">
+              <li><span>1</span>Ультразвук</li>
+              <li><span>2</span>Air Flow</li>
+              <li><span>3</span>Полировка</li>
+              <li><span>4</span>Фторирование</li>
+            </ol>
+
+            <div class="offer-flagship__foot">
+              <a class="btn btn-primary" href="#booking" data-select-topic="Профчистка «Всё включено» (5 500 ₽)">Записаться по акции</a>
+            </div>
+          </article>
+
+          <div class="offers-side">
+            <article class="offer-line">
+              <div class="offer-line__head">
+                <h3>Корейские импланты</h3>
+                <span class="offer-line__price">от 22 800 ₽</span>
+              </div>
+              <p class="offer-desc">Установка импланта с пожизненной гарантией производителя и подбором коронки.</p>
+              <a class="text-link" href="#booking" data-select-topic="Консультация по имплантации (от 22 800 ₽)">Записаться на консультацию →</a>
+            </article>
+
+            <article class="offer-line">
+              <div class="offer-line__head">
+                <h3>Скидка в день рождения</h3>
+                <span class="offer-line__tag">Именинникам</span>
+              </div>
+              <p class="offer-desc">Специальные условия на лечение и гигиену в день рождения и ближайшие дни. Размер скидки подскажет администратор.</p>
+              <a class="text-link" href="#booking" data-select-topic="Запись со скидкой в день рождения">Уточнить условия и записаться →</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. НАПРАВЛЕНИЯ ЛЕЧЕНИЯ (Фирменный интерактивный индекс + превью врача, ноль одинаковых плиток) -->
+    <section class="section section--tint" id="services" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <h2>Направления лечения</h2>
+        </div>
+
+        <div class="services-explorer" data-services-explorer>
+          <div class="services-index" role="tablist" aria-label="Направления лечения">
+            <button class="service-tab is-active" type="button" role="tab" aria-selected="true" data-service-id="therapy">
+              <span class="service-tab__num">1</span>
+              <span class="service-tab__body">
+                <strong>Терапия</strong>
+                <small>Кариес, пломбы и восстановление зуба</small>
+              </span>
+              <span class="service-tab__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="service-tab" type="button" role="tab" aria-selected="false" data-service-id="endo">
+              <span class="service-tab__num">2</span>
+              <span class="service-tab__body">
+                <strong>Лечение каналов (эндодонтия)</strong>
+                <small>Работа с корнями под стоматологическим микроскопом</small>
+              </span>
+              <span class="service-tab__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="service-tab" type="button" role="tab" aria-selected="false" data-service-id="hygiene">
+              <span class="service-tab__num">3</span>
+              <span class="service-tab__body">
+                <strong>Чистка и профилактика</strong>
+                <small>Air Flow, снятие камня, отбеливание, фторирование</small>
+              </span>
+              <span class="service-tab__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="service-tab" type="button" role="tab" aria-selected="false" data-service-id="surgery">
+              <span class="service-tab__num">4</span>
+              <span class="service-tab__body">
+                <strong>Хирургия</strong>
+                <small>Бережное удаление зубов, кист, костная пластика</small>
+              </span>
+              <span class="service-tab__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="service-tab" type="button" role="tab" aria-selected="false" data-service-id="ortho-prosthetics">
+              <span class="service-tab__num">5</span>
+              <span class="service-tab__body">
+                <strong>Коронки и протезирование</strong>
+                <small>Циркониевые и керамические коронки, виниры, протезы</small>
+              </span>
+              <span class="service-tab__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="service-tab" type="button" role="tab" aria-selected="false" data-service-id="implant">
+              <span class="service-tab__num">6</span>
+              <span class="service-tab__body">
+                <strong>Имплантация</strong>
+                <small>Корейские импланты, временные и постоянные коронки</small>
+              </span>
+              <span class="service-tab__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="service-tab" type="button" role="tab" aria-selected="false" data-service-id="orthodontics">
+              <span class="service-tab__num">7</span>
+              <span class="service-tab__body">
+                <strong>Исправление прикуса</strong>
+                <small>Брекеты, каппы, ретейнеры и пластинки для детей и взрослых</small>
+              </span>
+              <span class="service-tab__arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <aside class="service-detail" data-service-detail aria-live="polite">
+            <div class="service-detail__inner" data-detail-inner>
+              <p class="service-detail__eyebrow" data-detail-tag>Терапия</p>
+              <h3 data-detail-title>Лечение кариеса и восстановление зубов</h3>
+              <p class="service-detail__desc" data-detail-desc>Лечим поверхностный и глубокий кариес, аккуратно восстанавливаем сколы и устанавливаем композитные виниры под современной анестезией.</p>
+
+              <ul class="service-detail__list" data-detail-list>
+                <li>Лечение поверхностного и глубокого кариеса</li>
+                <li>Восстановление анатомической формы зуба</li>
+                <li>Композитные виниры и замена старых пломб</li>
+              </ul>
+
+              <div class="service-detail__doctor">
+                <img data-detail-doc-img src="./assets/doctor-garaev.jpg" alt="Гараев Рустем Минзагирович" width="52" height="52">
+                <div>
+                  <span class="doc-caption">Профильный врач</span>
+                  <strong data-detail-doc-name>Гараев Рустем Минзагирович</strong>
+                </div>
+              </div>
+
+              <div class="service-detail__foot">
+                <a class="btn btn-primary" href="#booking" data-detail-cta data-select-topic="Терапия">Записаться на приём</a>
+                <a class="text-link" href="#doctors">Все врачи →</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ОПЛАТА ЧАСТЯМИ (Интерактивный расчёт платежа вместо 4 сухих плашек) -->
+    <section class="section" id="installment" data-reveal>
+      <div class="container">
+        <div class="installment-box">
+          <div class="installment-layout">
+            <div class="installment-copy">
+              <h2>Оплата частями без переплаты</h2>
+              <p class="installment-lead">Разбейте имплантацию, протезирование или комплексное лечение на ежемесячные платежи. Проценты платит клиника, для оформления нужен только паспорт.</p>
+
+              <ul class="installment-facts">
+                <li><strong>0% переплаты</strong> — Т-Банк или карта «Халва»</li>
+                <li><strong>10 минут</strong> — предварительное решение в клинике</li>
+                <li><strong>от 3 000 ₽ до 1 000 000 ₽</strong> — на срок до 12 месяцев</li>
+              </ul>
+
+              <a class="btn btn-light" href="#booking" data-installment-cta data-select-topic="Рассрочка 0%: 22 800 ₽ на 12 мес.">Уточнить условия рассрочки</a>
+            </div>
+
+            <div class="installment-calc" data-calc>
+              <div class="calc-presets" role="group" aria-label="Быстрый выбор суммы лечения">
+                <button class="preset-btn" type="button" data-calc-preset="15000">Лечение · 15 000 ₽</button>
+                <button class="preset-btn is-active" type="button" data-calc-preset="22800">Имплант · 22 800 ₽</button>
+                <button class="preset-btn" type="button" data-calc-preset="60000">Коронки · 60 000 ₽</button>
+              </div>
+
+              <div class="calc-control">
+                <div class="calc-row">
+                  <label for="calc-amount">Сумма лечения</label>
+                  <strong data-calc-amount-label>22 800 ₽</strong>
+                </div>
+                <input id="calc-amount" type="range" min="6000" max="150000" step="200" value="22800" data-calc-range>
+              </div>
+
+              <div class="calc-months" role="group" aria-label="Срок рассрочки">
+                <button class="month-btn" type="button" data-calc-months="6">6 месяцев</button>
+                <button class="month-btn is-active" type="button" data-calc-months="12">12 месяцев</button>
+              </div>
+
+              <div class="calc-result">
+                <span>Ориентировочный платёж</span>
+                <strong data-calc-monthly>1 900 ₽ / мес</strong>
+                <small>Переплата 0 ₽ &middot; точный график после составления плана лечения</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. О ЦЕНТРЕ СТОМАТОЛОГИИ (Фотогалерея с crossfade + чистые факты без коробок) -->
+    <section class="section section--tint" id="about" data-reveal>
+      <div class="container about-grid">
+        <div class="about-gallery">
+          <figure class="gallery-main">
+            <img data-gallery-main src="./assets/consultation.webp" alt="Разбор 3D-снимка и планирование лечения в Центре Стоматологии">
+            <figcaption class="gallery-caption" data-gallery-caption>Разбор 3D-снимка и планирование лечения</figcaption>
+          </figure>
+          <div class="gallery-thumbs" role="tablist" aria-label="Фотографии клиники">
+            <button class="gallery-thumb is-active" type="button" data-gallery-src="./assets/consultation.webp" data-gallery-alt="Разбор 3D-снимка и планирование лечения">
+              <img src="./assets/consultation.webp" alt="Диагностика">
+            </button>
+            <button class="gallery-thumb" type="button" data-gallery-src="./assets/cabinet-purple.jpg" data-gallery-alt="Кабинет и стерилизационное оборудование (автоклав)">
+              <img src="./assets/cabinet-purple.jpg" alt="Кабинет и автоклав">
+            </button>
+            <button class="gallery-thumb" type="button" data-gallery-src="./assets/cabinet-burgundy.jpg" data-gallery-alt="Стоматологический кабинет приёма">
+              <img src="./assets/cabinet-burgundy.jpg" alt="Кабинет стоматолога">
+            </button>
+            <button class="gallery-thumb" type="button" data-gallery-src="./assets/cabinet-light.jpg" data-gallery-alt="Стоматологическая установка KaVo">
+              <img src="./assets/cabinet-light.jpg" alt="Оборудование KaVo">
+            </button>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <h2>О центре стоматологии</h2>
+          <p class="about-lead">Лечение взрослых и детей. Диагностика, снимки и работа со стоматологическим микроскопом на месте. При необходимости проводим лечение под наркозом.</p>
+
+          <dl class="facts-lines">
+            <div class="fact-line">
+              <dt>с 2018 года</dt>
+              <dd>Официальная медицинская лицензия <a href="#legal">ЛО-16-01-007-101</a></dd>
+            </div>
+            <div class="fact-line">
+              <dt>Микроскоп и наркоз</dt>
+              <dd>Точная диагностика каналов и лечение без страха боли</dd>
+            </div>
+            <div class="fact-line">
+              <dt>Без выходных</dt>
+              <dd>Пн–Пт 08:00–20:00, Сб–Вс 09:00–15:00</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ВРАЧИ (Стрелки только там, где есть реальный скролл < 1080px) -->
+    <section class="section" id="doctors" data-reveal>
+      <div class="container">
+        <div class="section-head section-head--row">
+          <h2>Профильные специалисты, которым доверяют наши пациенты</h2>
+          <div class="carousel-controls" aria-label="Навигация по врачам">
+            <button class="circle-btn" type="button" data-carousel-prev aria-label="Предыдущий врач">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 5 7.5 10l5 5"/></svg>
+            </button>
+            <button class="circle-btn" type="button" data-carousel-next aria-label="Следующий врач">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5 12.5 10l-5 5"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="doctors-track" data-doctors-track>
+          <article class="doctor-card">
+            <figure class="doctor-photo">
+              <img src="./assets/doctor-latypova-current.webp" alt="Латыпова Аделия Маратовна" width="400" height="400">
+            </figure>
+            <p class="doctor-role">Ортодонт</p>
+            <h3>Латыпова Аделия Маратовна</h3>
+            <p class="doctor-desc">Исправление прикуса, брекеты, ретейнеры, трейнеры, пластинки.</p>
+            <a class="text-link" href="#booking" data-select-topic="Запись к врачу: Латыпова А. М.">Записаться к врачу →</a>
+          </article>
+
+          <article class="doctor-card">
+            <figure class="doctor-photo">
+              <img src="./assets/doctor-sharafullin.jpg" alt="Шарафуллин Ренат Мустафаевич" width="400" height="400">
+            </figure>
+            <p class="doctor-role">Ортопед, хирург</p>
+            <h3>Шарафуллин Ренат Мустафаевич</h3>
+            <p class="doctor-desc">Удаление зубов, протезирование, восстановление зубов.</p>
+            <a class="text-link" href="#booking" data-select-topic="Запись к врачу: Шарафуллин Р. М.">Записаться к врачу →</a>
+          </article>
+
+          <article class="doctor-card">
+            <figure class="doctor-photo">
+              <img src="./assets/doctor-garaev.jpg" alt="Гараев Рустем Минзагирович" width="400" height="400">
+            </figure>
+            <p class="doctor-role">Терапевт</p>
+            <h3>Гараев Рустем Минзагирович</h3>
+            <p class="doctor-desc">Лечение зубов, профессиональная чистка, отбеливание.</p>
+            <a class="text-link" href="#booking" data-select-topic="Запись к врачу: Гараев Р. М.">Записаться к врачу →</a>
+          </article>
+
+          <article class="doctor-card">
+            <figure class="doctor-photo">
+              <img src="./assets/doctor-ibragimova.jpg" alt="Ибрагимова Лиана Ренатовна" width="400" height="400">
+            </figure>
+            <p class="doctor-role">Ортопед, терапевт</p>
+            <h3>Ибрагимова Лиана Ренатовна</h3>
+            <p class="doctor-desc">Коронки, виниры, терапия, протезирование.</p>
+            <a class="text-link" href="#booking" data-select-topic="Запись к врачу: Ибрагимова Л. Р.">Записаться к врачу →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ЗАПИСЬ И КОНТАКТЫ (Честный выбор дня + фолбэк карты + тач-зоны >= 44px) -->
+    <section class="section section--tint" id="contacts" data-reveal>
+      <div class="container contacts-grid">
+        <div class="booking-panel" id="booking">
+          <h2>Записаться в удобный день</h2>
+          <p class="booking-lead">Оставьте номер телефона или напишите в MAX. Подберём ближайшее свободное время.</p>
+
+          <form class="booking-form" data-booking-form novalidate>
+            <input type="hidden" name="topic" value="" data-topic-input>
+            <input type="hidden" name="day" value="Ближайший день" data-day-input>
+
+            <div class="selected-topic" data-topic-badge hidden>
+              <span data-topic-text></span>
+              <button class="topic-clear" type="button" data-topic-clear aria-label="Сбросить выбранную услугу">×</button>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Когда удобно прийти</span>
+              <div class="day-chips" role="group" aria-label="Удобный день приёма">
+                <button class="day-chip is-active" type="button" data-day-chip="Ближайший день">Ближайший день</button>
+                <button class="day-chip" type="button" data-day-chip="Сегодня">Сегодня</button>
+                <button class="day-chip" type="button" data-day-chip="Завтра">Завтра</button>
+                <button class="day-chip" type="button" data-day-chip="В выходные">В выходные</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="patient-name">Имя</label>
+              <input id="patient-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
+            </div>
+
+            <div class="field">
+              <label for="patient-phone">Телефон</label>
+              <input id="patient-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (999) 000-00-00" required>
+            </div>
+
+            <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+
+            <button class="btn btn-primary btn-full" type="submit">Записаться на приём</button>
+            <p class="form-consent">Перезвоним в течение 15 минут. Отправляя заявку, вы соглашаетесь с политикой обработки персональных данных.</p>
+          </form>
+
+          <div class="direct-contact-bar">
+            <a class="direct-phone" href="tel:+78432072752">+7 843 207 27 52</a>
+            <div class="direct-icons">
+              <a class="social-icon-btn" href="https://max.ru/u/f9LHodD0cOJxEsJPGJnvyHu5Z9IA0JkzHbpvGZS8a227WwFG_WCtech0sI8" target="_blank" rel="noreferrer noopener" aria-label="Написать в MAX" title="MAX">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                  <path d="M12 3C6.9 3 3 6.8 3 11.7c0 2.1.8 4.1 2.1 5.6L4.3 21l4.1-1.3c1.1.4 2.3.7 3.6.7 5.1 0 9-3.8 9-8.7S17.1 3 12 3Z" fill="currentColor" opacity="0.14"/>
+                  <path d="M12 3C6.9 3 3 6.8 3 11.7c0 2.1.8 4.1 2.1 5.6L4.3 21l4.1-1.3c1.1.4 2.3.7 3.6.7 5.1 0 9-3.8 9-8.7S17.1 3 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M8.4 14.5V9.3l3.6 3.1 3.6-3.1v5.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="social-icon-btn" href="https://vk.ru/stomat_center_116" target="_blank" rel="noreferrer noopener" aria-label="Страница ВКонтакте" title="ВКонтакте">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                  <path d="M12.78 16.5c-5.47 0-8.59-3.75-8.72-10h2.74c.09 4.59 2.11 6.53 3.71 6.93V6.5h2.58v3.96c1.58-.17 3.24-1.97 3.8-3.96h2.58c-.43 2.45-2.23 4.25-3.51 5 1.28.6 3.33 2.17 4.11 5h-2.84c-.61-1.9-2.13-3.37-4.14-3.57v3.57h-.31Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-panel">
+          <div class="map-frame">
+            <img class="map-fallback" src="./assets/map-yandex.png" alt="Схема проезда: Казань, Проспект Камалеева, 34">
+            <iframe src="https://yandex.ru/map-widget/v1/?ll=49.195536%2C55.783737&pt=49.195536%2C55.783737%2Cpm2rdm&z=16" title="Карта: Центр стоматологии, Казань, Проспект Камалеева, 34" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="map-meta">
+            <div>
+              <strong>Казань, Проспект Камалеева, 34</strong>
+              <p>Советский район &middot; Пн–Пт 08:00–20:00, Сб–Вс 09:00–15:00</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="https://yandex.ru/maps/org/tsentr_stomatologii/43495302556/" target="_blank" rel="noreferrer noopener">Построить маршрут</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="legal">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="./assets/logo-round.png" alt="" width="44" height="44">
+          <div>
+            <strong>Центр Стоматологии</strong>
+            <p>Казань, Проспект Камалеева, 34</p>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#offers">Акции</a>
+          <a href="#services">Направления</a>
+          <a href="#installment">Рассрочка 0%</a>
+          <a href="#about">О центре</a>
+          <a href="#doctors">Врачи</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="footer-contacts">
+          <a href="tel:+78432072752">+7 843 207 27 52</a>
+          <a href="mailto:centrstomat@mail.ru">centrstomat@mail.ru</a>
+          <div class="footer-socials">
+            <a href="https://max.ru/u/f9LHodD0cOJxEsJPGJnvyHu5Z9IA0JkzHbpvGZS8a227WwFG_WCtech0sI8" target="_blank" rel="noreferrer noopener">MAX</a>
+            <a href="https://vk.ru/stomat_center_116" target="_blank" rel="noreferrer noopener">ВКонтакте</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>ООО «Центр Стоматологии» &middot; Лицензия ЛО-16-01-007-101 от 20.08.2018 &middot; ОГРН 1171690124297 &middot; ИНН 1660305152</p>
+        <p class="footer-disclaimer">Есть противопоказания, проконсультируйтесь с врачом.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

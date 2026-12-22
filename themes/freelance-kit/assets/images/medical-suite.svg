@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Private clinic visual panel</title>
+  <desc id="desc">A calm abstract medical clinic panel with care cards, appointment timeline, and diagnostic details.</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="70" x2="860" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FFFD"/>
+      <stop offset="1" stop-color="#DCEDEA"/>
+    </linearGradient>
+    <linearGradient id="card" x1="180" y1="110" x2="760" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F7FBFA"/>
+    </linearGradient>
+    <filter id="shadow" x="120" y="70" width="720" height="600" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#10212B" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="960" height="720" rx="32" fill="url(#bg)"/>
+  <circle cx="782" cy="142" r="82" fill="#FFF8ED"/>
+  <circle cx="184" cy="608" r="110" fill="#C7E3DF"/>
+  <g filter="url(#shadow)">
+    <rect x="160" y="96" width="640" height="528" rx="28" fill="url(#card)"/>
+  </g>
+  <rect x="208" y="144" width="256" height="36" rx="18" fill="#DCEDEA"/>
+  <rect x="208" y="204" width="356" height="28" rx="14" fill="#10212B"/>
+  <rect x="208" y="250" width="420" height="18" rx="9" fill="#64737B" opacity=".52"/>
+  <rect x="208" y="282" width="318" height="18" rx="9" fill="#64737B" opacity=".36"/>
+  <rect x="608" y="152" width="112" height="112" rx="24" fill="#0B6B73"/>
+  <rect x="656" y="178" width="16" height="60" rx="8" fill="#FFFFFF"/>
+  <rect x="634" y="200" width="60" height="16" rx="8" fill="#FFFFFF"/>
+  <rect x="208" y="344" width="160" height="136" rx="20" fill="#F4F8F7"/>
+  <rect x="400" y="344" width="160" height="136" rx="20" fill="#F4F8F7"/>
+  <rect x="592" y="344" width="160" height="136" rx="20" fill="#F4F8F7"/>
+  <circle cx="248" cy="386" r="22" fill="#0B6B73"/>
+  <circle cx="440" cy="386" r="22" fill="#D7A756"/>
+  <circle cx="632" cy="386" r="22" fill="#0B6B73"/>
+  <rect x="232" y="432" width="104" height="14" rx="7" fill="#10212B"/>
+  <rect x="424" y="432" width="104" height="14" rx="7" fill="#10212B"/>
+  <rect x="616" y="432" width="104" height="14" rx="7" fill="#10212B"/>
+  <rect x="232" y="454" width="76" height="10" rx="5" fill="#64737B" opacity=".48"/>
+  <rect x="424" y="454" width="76" height="10" rx="5" fill="#64737B" opacity=".48"/>
+  <rect x="616" y="454" width="76" height="10" rx="5" fill="#64737B" opacity=".48"/>
+  <rect x="208" y="520" width="544" height="56" rx="18" fill="#10212B"/>
+  <rect x="236" y="541" width="132" height="14" rx="7" fill="#FFFFFF"/>
+  <rect x="596" y="536" width="112" height="24" rx="12" fill="#D7A756"/>
+</svg>
+

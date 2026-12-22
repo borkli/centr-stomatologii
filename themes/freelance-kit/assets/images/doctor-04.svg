@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="t d">
+  <title id="t">Doctor portrait placeholder</title>
+  <desc id="d">Abstract portrait placeholder for a medical specialist card.</desc>
+  <rect width="640" height="480" rx="28" fill="#F5FAF9"/>
+  <circle cx="126" cy="116" r="82" fill="#FFF3D4"/>
+  <circle cx="514" cy="374" r="118" fill="#C9E9E3"/>
+  <path d="M184 432c18-88 76-140 142-140s124 52 142 140H184Z" fill="#0B7F83"/>
+  <circle cx="326" cy="204" r="84" fill="#F0CDBB"/>
+  <path d="M247 196c8-72 61-113 128-96 57 14 89 51 94 108-75-19-143-22-222-12Z" fill="#15353B"/>
+  <rect x="258" y="350" width="134" height="42" rx="21" fill="#fff"/>
+</svg>
+

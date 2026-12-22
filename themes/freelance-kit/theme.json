@@ -1,0 +1,114 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.0/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        { "slug": "canvas", "color": "#FCFDFC", "name": "Фон" },
+        { "slug": "tint", "color": "#F2F6F4", "name": "Мягкий шалфей" },
+        { "slug": "surface", "color": "#FFFFFF", "name": "Белый" },
+        { "slug": "ink", "color": "#13201E", "name": "Основной текст" },
+        { "slug": "muted", "color": "#465B57", "name": "Вторичный текст" },
+        { "slug": "border", "color": "#DCE6E2", "name": "Граница" },
+        { "slug": "accent", "color": "#0F766E", "name": "Изумрудный акцент" },
+        { "slug": "accent-hover", "color": "#0B5D57", "name": "Акцент (наведение)" },
+        { "slug": "accent-soft", "color": "#E6F4F1", "name": "Светлый изумруд" },
+        { "slug": "teal-panel", "color": "#115E59", "name": "Глубокий изумруд" },
+        { "slug": "warm-bg", "color": "#FEF3C7", "name": "Тёплая плашка" },
+        { "slug": "warm-ink", "color": "#92400E", "name": "Тёплый текст" }
+      ]
+    },
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1180px"
+    },
+    "spacing": {
+      "spacingScale": { "steps": 0 },
+      "spacingSizes": [
+        { "slug": "xs", "size": "8px", "name": "XS" },
+        { "slug": "sm", "size": "16px", "name": "SM" },
+        { "slug": "md", "size": "24px", "name": "MD" },
+        { "slug": "lg", "size": "48px", "name": "LG" },
+        { "slug": "xl", "size": "96px", "name": "XL" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Golos Text\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "slug": "golos",
+          "name": "Golos Text"
+        },
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "slug": "system",
+          "name": "System"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "size": "14px", "name": "Small" },
+        { "slug": "base", "size": "16px", "name": "Base" },
+        { "slug": "medium", "size": "18px", "name": "Medium" },
+        { "slug": "large", "size": "24px", "name": "Large" },
+        { "slug": "x-large", "size": "38px", "name": "XL" },
+        { "slug": "xx-large", "size": "54px", "name": "XXL" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|canvas",
+      "text": "var:preset|color|ink"
+    },
+    "elements": {
+      "button": {
+        "border": { "radius": "12px" },
+        "color": {
+          "background": "var:preset|color|accent",
+          "text": "var:preset|color|surface"
+        },
+        "spacing": {
+          "padding": {
+            "top": "12px",
+            "right": "22px",
+            "bottom": "12px",
+            "left": "22px"
+          }
+        },
+        "typography": {
+          "fontSize": "15px",
+          "fontWeight": "600"
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|golos",
+          "fontWeight": "700",
+          "lineHeight": "1.15"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var:preset|color|accent"
+        }
+      }
+    },
+    "spacing": {
+      "blockGap": "20px"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|golos",
+      "fontSize": "16px",
+      "lineHeight": "1.55"
+    }
+  },
+  "templateParts": [
+    { "area": "header", "name": "header", "title": "Header" },
+    { "area": "footer", "name": "footer", "title": "Footer" }
+  ],
+  "customTemplates": [
+    { "name": "dental-centre", "postTypes": ["page"], "title": "Dental Centre Home" }
+  ]
+}
