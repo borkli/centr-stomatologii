@@ -53,13 +53,13 @@
     document.documentElement.classList.add('dc-reveal-ready');
     const isNarrow = window.matchMedia('(max-width: 640px)').matches;
     const revealTargets = document.querySelectorAll(
-      '.dc-section__title, .dc-offer-flagship, .dc-offer-row, .dc-services-explorer, .dc-installment-panel, .dc-about-copy, .dc-about-media, .dc-doctors-grid, .dc-faq-board, .dc-booking-card, .dc-map-card'
+      '.dc-section__title, .dc-offer-flagship, .dc-offer-row, .dc-services-explorer, .dc-installment-panel, .dc-about-copy, .dc-about-media, .dc-doctors-grid, .dc-faq-board, .dc-booking-card'
     );
 
     // Assign subtle stagger delays to sibling cards inside grids
-    document.querySelectorAll('.dc-offers-stack, .dc-doctors-grid, .dc-contacts-grid').forEach((group) => {
+    document.querySelectorAll('.dc-offers-stack, .dc-doctors-grid').forEach((group) => {
       Array.from(group.children).forEach((child, idx) => {
-        if (child.matches('.dc-offer-row, .dc-doc-card, .dc-booking-card, .dc-map-card')) {
+        if (child.matches('.dc-offer-row, .dc-doc-card')) {
           child.style.setProperty('--dc-delay', `${idx * 95}ms`);
         }
       });
@@ -82,10 +82,91 @@
     });
   }
 
+  // Context-aware booking banner: clicking a doctor or offer pre-fills context in #booking
+  const bookingCard = document.getElementById('booking');
+  const setBookingContext = (label) => {
+    if (!bookingCard || !label) return;
+    let banner = bookingCard.querySelector('.dc-booking-context');
+    if (!banner) {
+      banner = document.createElement('div');
+      banner.className = 'dc-booking-context';
+      const lead = bookingCard.querySelector('.dc-booking-lead');
+      if (lead && lead.nextSibling) {
+        lead.parentNode.insertBefore(banner, lead.nextSibling);
+      } else {
+        bookingCard.appendChild(banner);
+      }
+    }
+    banner.innerHTML = '';
+    const txt = document.createElement('span');
+    txt.textContent = label;
+    const clearBtn = document.createElement('button');
+    clearBtn.type = 'button';
+    clearBtn.className = 'dc-booking-context__clear';
+    clearBtn.setAttribute('aria-label', 'Убрать выбор');
+    clearBtn.textContent = '×';
+    clearBtn.addEventListener('click', () => {
+      banner.remove();
+      const hidden = bookingCard.querySelector('input[name="dc_booking_context"]');
+      if (hidden) hidden.value = '';
+    });
+    banner.appendChild(txt);
+    banner.appendChild(clearBtn);
+
+    const form = bookingCard.querySelector('form');
+    if (form) {
+      let hidden = form.querySelector('input[name="dc_booking_context"]');
+      if (!hidden) {
+        hidden = document.createElement('input');
+        hidden.type = 'hidden';
+        hidden.name = 'dc_booking_context';
+        form.appendChild(hidden);
+      }
+      hidden.value = label;
+    }
+  };
+
+  // Toggle mobile/tablet burger button: handle pointerdown BEFORE WP focusout closes & re-opens on click
+  document.addEventListener(
+    'pointerdown',
+    (e) => {
+      const openBtn = e.target.closest('.dc-nav .wp-block-navigation__responsive-container-open');
+      if (!openBtn) return;
+      const nav = openBtn.closest('.dc-nav');
+      const modal = nav && nav.querySelector('.wp-block-navigation__responsive-container.is-menu-open');
+      if (!modal) {
+        delete openBtn.dataset.dcClosing;
+        return;
+      }
+      openBtn.dataset.dcClosing = '1';
+      e.preventDefault();
+    },
+    true
+  );
+  document.addEventListener(
+    'click',
+    (e) => {
+      const openBtn = e.target.closest('.dc-nav .wp-block-navigation__responsive-container-open');
+      if (!openBtn) return;
+      const nav = openBtn.closest('.dc-nav');
+      const modal = nav && nav.querySelector('.wp-block-navigation__responsive-container.is-menu-open');
+      if (!modal && openBtn.dataset.dcClosing !== '1') return;
+      delete openBtn.dataset.dcClosing;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      const closeBtn = (modal || nav).querySelector('.wp-block-navigation__responsive-container-close');
+      if (closeBtn && modal) closeBtn.click();
+    },
+    true
+  );
+
   // Smart anchor navigation: #top scrolls to 0; sections center in viewport (or align cleanly below header)
   document.addEventListener('click', (e) => {
     const link = e.target.closest('a[href*="#"]');
     if (!link) return;
+    if (link.dataset.bookingContext) {
+      setBookingContext(link.dataset.bookingContext);
+    }
     let url;
     try {
       url = new URL(link.href, window.location.href);
@@ -171,11 +252,10 @@
     detailCol.className = 'dc-service-detail-col';
     detailCol.setAttribute('aria-live', 'polite');
 
-    items.forEach((item, idx) => {
+    items.forEach((item) => {
       const head = item.querySelector('.dc-service-head');
       const body = item.querySelector('.dc-service-body');
       if (head) {
-        head.setAttribute('data-num', String(idx + 1));
         head.setAttribute('role', 'button');
         head.setAttribute('tabindex', '0');
         head.setAttribute('aria-expanded', item.classList.contains('is-open') ? 'true' : 'false');
@@ -496,16 +576,19 @@
   }
 
   // 5. Auto lazy-load interactive 2GIS organization map via IntersectionObserver (zero competitor ads)
+  // Single lazy mechanism (no iframe.loading='lazy') + explicit container height for Safari/WebKit.
   const mapFrame = document.querySelector('.dc-map-frame');
   if (mapFrame) {
     const mountMap = () => {
       if (mapFrame.dataset.loaded) return;
       mapFrame.dataset.loaded = '1';
+      const rect = mapFrame.getBoundingClientRect();
       const iframe = document.createElement('iframe');
       iframe.src =
         'https://widgets.2gis.com/widget?type=firmsonmap&options=%7B%22pos%22%3A%7B%22lat%22%3A55.78533358789559%2C%22lon%22%3A49.19624090194703%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22kazan%22%7D%2C%22org%22%3A%2270000001034032104%22%7D';
       iframe.title = 'Карта 2ГИС: Центр стоматологии, Казань, проспект Камалеева, 34';
-      iframe.loading = 'lazy';
+      if (rect.width > 0) iframe.width = String(Math.round(rect.width));
+      iframe.height = String(Math.max(300, Math.round(rect.height || 440)));
       mapFrame.appendChild(iframe);
     };
     if ('IntersectionObserver' in window) {
@@ -516,7 +599,7 @@
             mapObs.disconnect();
           }
         },
-        { rootMargin: '400px 0px' }
+        { rootMargin: '600px 0px' }
       );
       mapObs.observe(mapFrame);
     } else {
